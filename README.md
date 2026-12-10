@@ -62,11 +62,10 @@ FinSnap needs FreeCAD 1.1 or newer and is tested with the stable release and the
 
 ### Addon Manager
 
-FinSnap is not yet listed in the FreeCAD Addon Manager. Until then, the Addon Manager can install it as a custom repository. This works the same on Windows, macOS and Linux and in every package of FreeCAD, finds the right folder by itself, needs no git and brings updates:
+FinSnap is listed in the FreeCAD Addon Manager. Installing it there works the same on Windows, macOS and Linux and in every package of FreeCAD, finds the right folder by itself, needs no git and brings updates:
 
-1. Open **Edit → Preferences → Addon Manager**.
-2. Under **Custom repositories**, add an entry with the repository URL `https://github.com/Maik-0000FF/FinSnap` and the branch `main`. FreeCAD 1.1 needs the branch, since it takes `master` when none is given; newer versions find it themselves.
-3. Open **Tools → Addon Manager**, find FinSnap, install it and restart FreeCAD.
+1. Open **Tools → Addon Manager**.
+2. Find FinSnap, install it and restart FreeCAD.
 
 ### Manual
 

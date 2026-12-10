@@ -44,7 +44,6 @@
       <freecadmin>1.1.0</freecadmin>
       <depend type="internal">Part</depend>
       <depend type="internal">MeshPart</depend>
-      <depend type="internal">Import</depend>
       <depend type="python">numpy</depend>
     </workbench>
   </content>

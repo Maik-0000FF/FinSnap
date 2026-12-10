@@ -394,7 +394,7 @@
     </message>
     <message>
         <location filename="../commands.py" line="1067"/>
-        <location filename="../taskpanel.py" line="1074"/>
+        <location filename="../taskpanel.py" line="1005"/>
         <source>Add counter fin</source>
         <translation>Gegenfinne hinzufügen</translation>
     </message>
@@ -865,117 +865,117 @@
         <translation>die Gegenfinne gehört unter eine ebene Fläche, nicht unter die Seite eines Zylinders oder Rohrs</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="996"/>
+        <location filename="../taskpanel.py" line="927"/>
         <source>FinSnap parameters</source>
         <translation>FinSnap-Parameter</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="240"/>
+        <location filename="../taskpanel.py" line="223"/>
         <source>Side view</source>
         <translation>Seitenansicht</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="137"/>
+        <location filename="../taskpanel.py" line="120"/>
         <source>Main fin</source>
         <translation>Hauptfinne</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="138"/>
+        <location filename="../taskpanel.py" line="121"/>
         <source>Counter fin</source>
         <translation>Gegenfinne</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="212"/>
+        <location filename="../taskpanel.py" line="195"/>
         <source>The part no longer stands one of the ways Quick fins found, or there is only one.</source>
         <translation>Das Teil steht nicht mehr so, wie es eine der von Quick fins gefundenen Möglichkeiten vorsieht, oder es gibt nur eine.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="222"/>
+        <location filename="../taskpanel.py" line="205"/>
         <source>Smallest tipping angle at layer %d, %.1f mm high</source>
         <translation>Kleinster Kippwinkel bei Schicht %d, %.1f mm hoch</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="241"/>
+        <location filename="../taskpanel.py" line="224"/>
         <source>Top view</source>
         <translation>Draufsicht</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="170"/>
+        <location filename="../taskpanel.py" line="153"/>
         <source>Edit fins</source>
         <translation>Finnen bearbeiten</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1062"/>
+        <location filename="../taskpanel.py" line="993"/>
         <source>To remove one fin, click it in the 3D view and press Remove selected fin, or the Delete key. The counter fin goes under the face leaning the other way, or under a face of the part you select. Drag the two arrows on a fin to move it along the face or to change its height, or type the values below; click another fin, or pick it in the list of fins, to put the arrows there. In the 3D view, the left and right arrow keys move that fin along the face, and Shift with the up or down arrow key steps its height to the next tine. Reset fins undoes every change by hand.</source>
         <translation>Um eine einzelne Finne zu entfernen, klicke sie in der 3D-Ansicht an und drücke „Gewählte Finne entfernen“ oder die Entf-Taste. Die Gegenfinne kommt unter die Fläche, die sich zur anderen Seite neigt, oder unter eine Fläche des Teils, die du wählst. Ziehe an den beiden Pfeilen einer Finne, um sie entlang der Fläche zu verschieben oder ihre Höhe zu ändern, oder tippe die Werte unten ein; klicke eine andere Finne an oder wähle sie in der Liste der Finnen, um die Pfeile dorthin zu setzen. In der 3D-Ansicht verschieben die Pfeiltasten links und rechts diese Finne entlang der Fläche, und Umschalt mit Pfeil hoch oder runter setzt ihre Höhe auf die nächste Zinke. „Finnen zurücksetzen“ nimmt jede Änderung von Hand zurück.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1072"/>
+        <location filename="../taskpanel.py" line="1003"/>
         <source>Remove selected fin</source>
         <translation>Gewählte Finne entfernen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1075"/>
+        <location filename="../taskpanel.py" line="1006"/>
         <source>Remove counter fin</source>
         <translation>Gegenfinne entfernen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1083"/>
+        <location filename="../taskpanel.py" line="1014"/>
         <source>The fins, the main fins from the left, then the counter fins. Pick one to put the arrows on it and select it.</source>
         <translation>Die Finnen, erst die Hauptfinnen von links, dann die Gegenfinnen. Wähle eine aus, um die Pfeile auf sie zu setzen und sie auszuwählen.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="121"/>
+        <location filename="../taskpanel.py" line="104"/>
         <source>Place on the face</source>
         <translation>Lage auf der Fläche</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="49"/>
+        <location filename="../taskpanel.py" line="50"/>
         <source>on</source>
         <translation>an</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="50"/>
+        <location filename="../taskpanel.py" line="51"/>
         <source>off</source>
         <translation>aus</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="52"/>
+        <location filename="../taskpanel.py" line="53"/>
         <source>Building the fins...</source>
         <translation>Finnen werden gebaut ...</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="54"/>
+        <location filename="../taskpanel.py" line="55"/>
         <source>From %s up to %s.</source>
         <translation>Von %s bis %s.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="126"/>
+        <location filename="../taskpanel.py" line="109"/>
         <source>Angle on the part</source>
         <translation>Winkel am Teil</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="131"/>
+        <location filename="../taskpanel.py" line="114"/>
         <source>Height</source>
         <translation>Höhe</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="195"/>
+        <location filename="../taskpanel.py" line="178"/>
         <source>%d faces overhang critically, %d too flat to print.</source>
         <translation>%d Flächen hängen kritisch über, %d zu flach zum Drucken.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="197"/>
+        <location filename="../taskpanel.py" line="180"/>
         <source>%d bridges span critically, %d too far to print.</source>
         <translation>%d Brücken spannen kritisch weit, %d zu weit zum Drucken.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="199"/>
+        <location filename="../taskpanel.py" line="182"/>
         <source>Quick fins found more than one way to stand the part. Click a row to stand it so; the part and its fins follow in the 3D view. Ways where the part would start printing in the air, an island, or where a face lies too flat or a bridge spans too far to print, are left out while one without is found. Overhangs counts the faces overhanging without fins, Bridges those spanning too far, with the longest span in brackets; yellow is critical, red not printable. Rated after the checks were switched on, every way stays listed in its order, shaded by what it finds.</source>
         <translation>Schnelle Finnen hat mehr als eine Möglichkeit gefunden, das Teil aufzustellen. Eine Zeile anklicken, um es so aufzustellen; Teil und Finnen folgen in der 3D-Ansicht. Möglichkeiten, bei denen das Teil in der Luft zu drucken beginnen würde, eine Insel, oder bei denen eine Fläche zu flach liegt oder eine Brücke zu weit spannt, um sie zu drucken, werden weggelassen, solange eine ohne gefunden wird. Überhänge zählt die Flächen, die ohne Finnen überhängen, Brücken die, die zu weit spannen, mit der längsten Spannweite in Klammern; gelb ist kritisch, rot nicht druckbar. Erst nach dem Einschalten der Prüfungen bewertet, bleibt jede Möglichkeit in ihrer Reihenfolge stehen, eingefärbt nach dem, was die Prüfung findet.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="208"/>
+        <location filename="../taskpanel.py" line="191"/>
         <source>Stand the part another way? The fins are planned anew: fins removed, moved or set to a height of their own, a turn of the part and the counter fin are undone.</source>
         <translation>Das Teil anders aufstellen? Die Finnen werden neu geplant: entfernte, verschobene Finnen und eigene Höhen, eine Drehung des Teils und die Gegenfinne werden aufgehoben.</translation>
     </message>
@@ -1000,199 +1000,199 @@
         <translation>Keine Brücke spannt weiter als %.1f mm.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="230"/>
+        <location filename="../taskpanel.py" line="213"/>
         <source>Checks whether the part stays standing while it is printed, layer by layer, on its own and held by these fins, which hold it only from their lowest tine up, and shows the plumb line from its centre of mass to the bed. Takes a moment on a large part.</source>
         <translation>Prüft Schicht für Schicht, ob das Teil während des Drucks stehen bleibt, allein und von diesen Finnen gehalten, die es erst ab ihrer untersten Zinke halten, und zeigt das Lot von seinem Schwerpunkt zum Bett. Dauert bei einem großen Teil einen Moment.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="234"/>
+        <location filename="../taskpanel.py" line="217"/>
         <source>Changed since the stability check: check again.</source>
         <translation>Seit der Prüfung der Standfestigkeit geändert: erneut prüfen.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="236"/>
+        <location filename="../taskpanel.py" line="219"/>
         <source>The part of this check is gone; delete the check.</source>
         <translation>Das Teil dieser Prüfung gibt es nicht mehr; lösche die Prüfung.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="238"/>
+        <location filename="../taskpanel.py" line="221"/>
         <source>Check part</source>
         <translation>Teil prüfen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1007"/>
+        <location filename="../taskpanel.py" line="938"/>
         <source>Hover over a field for an explanation. Letters in brackets point to the drawings below. A number typed or stepped is taken on Enter or when you leave the field, and then shown in the 3D view. Greyed-out fields have no effect with the current choices; their tooltip says why.</source>
         <translation>Für eine Erklärung mit der Maus über ein Feld fahren. Buchstaben in Klammern verweisen auf die Zeichnungen unten. Eine getippte oder schrittweise geänderte Zahl wird mit Enter oder beim Verlassen des Feldes übernommen und dann in der 3D-Ansicht gezeigt. Ausgegraute Felder wirken bei der aktuellen Auswahl nicht; ihr Tooltip sagt, warum.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1140"/>
+        <location filename="../taskpanel.py" line="1069"/>
         <source>New</source>
         <translation>Neu</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1141"/>
+        <location filename="../taskpanel.py" line="1070"/>
         <source>Make a profile of the values in the fields.</source>
         <translation>Aus den Werten in den Feldern ein Profil anlegen.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1143"/>
+        <location filename="../taskpanel.py" line="1072"/>
         <source>Rename</source>
         <translation>Umbenennen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1144"/>
+        <location filename="../taskpanel.py" line="1073"/>
         <source>Give this profile another name.</source>
         <translation>Diesem Profil einen anderen Namen geben.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1146"/>
+        <location filename="../taskpanel.py" line="1075"/>
         <source>Delete</source>
         <translation>Löschen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1147"/>
+        <location filename="../taskpanel.py" line="1076"/>
         <source>Delete this profile; the fields stay as they are, and the standard profile takes its place.</source>
         <translation>Dieses Profil löschen; die Felder bleiben, wie sie sind, und das Standardprofil tritt an seine Stelle.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1150"/>
+        <location filename="../taskpanel.py" line="1079"/>
         <source>Profile</source>
         <translation>Profil</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1164"/>
-        <location filename="../taskpanel.py" line="1397"/>
+        <location filename="../taskpanel.py" line="1093"/>
+        <location filename="../taskpanel.py" line="1326"/>
         <source>Factory settings</source>
         <translation>Werkseinstellungen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1185"/>
+        <location filename="../taskpanel.py" line="1114"/>
         <source>Check stability</source>
         <translation>Standfestigkeit prüfen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1299"/>
+        <location filename="../taskpanel.py" line="1228"/>
         <source>Stand another way</source>
         <translation>Anders aufstellen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1365"/>
+        <location filename="../taskpanel.py" line="1294"/>
         <source>Back to the standard: %s</source>
         <translation>Zurück auf den Standard: %s</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1453"/>
+        <location filename="../taskpanel.py" line="1382"/>
         <source>New profile</source>
         <translation>Neues Profil</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1454"/>
-        <location filename="../taskpanel.py" line="1463"/>
+        <location filename="../taskpanel.py" line="1383"/>
+        <location filename="../taskpanel.py" line="1392"/>
         <source>Name of the profile:</source>
         <translation>Name des Profils:</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1462"/>
+        <location filename="../taskpanel.py" line="1391"/>
         <source>Rename profile</source>
         <translation>Profil umbenennen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1477"/>
+        <location filename="../taskpanel.py" line="1406"/>
         <source>Delete profile</source>
         <translation>Profil löschen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1478"/>
+        <location filename="../taskpanel.py" line="1407"/>
         <source>Delete the profile &quot;%s&quot;?</source>
         <translation>Das Profil &quot;%s&quot; löschen?</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1508"/>
+        <location filename="../taskpanel.py" line="1437"/>
         <source>Nothing removed</source>
         <translation>Nichts entfernt</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1515"/>
+        <location filename="../taskpanel.py" line="1444"/>
         <source>Counter fin kept</source>
         <translation>Gegenfinne behalten</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1519"/>
+        <location filename="../taskpanel.py" line="1448"/>
         <source>Delete the fins?</source>
         <translation>Finnen löschen?</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1520"/>
+        <location filename="../taskpanel.py" line="1449"/>
         <source>These are the last fins. Delete the fins object? A part stood on an edge for these fins alone is laid flat again.</source>
         <translation>Das sind die letzten Finnen. Das Finnen-Objekt löschen? Ein Teil, das nur für diese Finnen auf eine Kante gestellt wurde, wird wieder flach gelegt.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1536"/>
+        <location filename="../taskpanel.py" line="1465"/>
         <source>Delete fins</source>
         <translation>Finnen löschen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1711"/>
+        <location filename="../taskpanel.py" line="1640"/>
         <source>%s %d</source>
         <translation>%s %d</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="564"/>
+        <location filename="../taskpanel.py" line="547"/>
         <source>Cancel fins</source>
         <translation>Finnen abbrechen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="111"/>
+        <location filename="../taskpanel.py" line="94"/>
         <source>Click a fin of these fins in the 3D view first.</source>
         <translation>Klicke zuerst eine dieser Finnen in der 3D-Ansicht an.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="122"/>
+        <location filename="../taskpanel.py" line="105"/>
         <source>Distance of the middle of the fin from the left end of the face, seen from outside. Type a value to move the fin there.</source>
         <translation>Abstand der Mitte der Finne vom linken Ende der Fläche, von außen gesehen. Wert eingeben, um die Finne dorthin zu verschieben.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="127"/>
+        <location filename="../taskpanel.py" line="110"/>
         <source>Position of the fin around the cylinder or tube, measured at the middle of its tines, in degrees from 0°, where it is first placed. Type a value to turn the part to it; the fin keeps its place.</source>
         <translation>Position der Finne am Umfang des Zylinders oder Rohrs, gemessen an der Mitte der Zinken, in Grad ab 0°, wo sie zuerst gesetzt wird. Wert eingeben, um das Teil dorthin zu drehen; die Finne bleibt an ihrem Platz.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="132"/>
+        <location filename="../taskpanel.py" line="115"/>
         <source>Height of this fin alone. Type a value to set it; Reset fins gives it the height of the others again.</source>
         <translation>Höhe nur dieser Finne. Wert eingeben, um sie zu setzen; Finnen zurücksetzen gibt ihr wieder die Höhe der anderen.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="183"/>
+        <location filename="../taskpanel.py" line="166"/>
         <source>Stand</source>
         <translation>Aufstellung</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="188"/>
+        <location filename="../taskpanel.py" line="171"/>
         <source>Stands on</source>
         <translation>Steht auf</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="188"/>
+        <location filename="../taskpanel.py" line="171"/>
         <source>Length</source>
         <translation>Länge</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="186"/>
+        <location filename="../taskpanel.py" line="169"/>
         <source>Islands</source>
         <translation>Inseln</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="190"/>
+        <location filename="../taskpanel.py" line="173"/>
         <source>Fins under</source>
         <translation>Finnen unter</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="190"/>
+        <location filename="../taskpanel.py" line="173"/>
         <source>Area</source>
         <translation>Flächeninhalt</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="221"/>
+        <location filename="../taskpanel.py" line="204"/>
         <source>Tips at layer %d, %.1f mm high</source>
         <translation>Kippt bei Schicht %d, %.1f mm hoch</translation>
     </message>
@@ -1207,58 +1207,58 @@
         <translation>%d Flächen hängen flacher als %.0f Grad zur Bettebene über, ohne Finnen, zu flach zum Drucken.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1073"/>
+        <location filename="../taskpanel.py" line="1004"/>
         <source>Reset fins</source>
         <translation>Finnen zurücksetzen</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1132"/>
+        <location filename="../taskpanel.py" line="1061"/>
         <source>The values of a print profile, nozzle, layers or material: choosing one sets the fields to them, but for the placement and the number of fins, and new fins start with them from then on.</source>
         <translation>Die Werte eines Druckprofils, also Düse, Schichten oder Material: Die Auswahl setzt die Felder auf diese Werte, außer Platzierung und Anzahl der Finnen, und neue Finnen starten ab dann damit.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1159"/>
+        <location filename="../taskpanel.py" line="1088"/>
         <source>Save to profile</source>
         <translation>Im Profil speichern</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1160"/>
+        <location filename="../taskpanel.py" line="1089"/>
         <source>Save the values in the fields to the profile chosen, and new fins start with them. Fields that differ from the profile are marked, and their button puts its value back.</source>
         <translation>Die Werte in den Feldern im gewählten Profil speichern; neue Finnen starten damit. Felder, die vom Profil abweichen, sind markiert, und ihr Knopf setzt den Wert des Profils zurück.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1165"/>
+        <location filename="../taskpanel.py" line="1094"/>
         <source>Forget what the profile chosen holds and set every field to the built-in value.</source>
         <translation>Den Inhalt des gewählten Profils verwerfen und jedes Feld auf den eingebauten Wert setzen.</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1398"/>
+        <location filename="../taskpanel.py" line="1327"/>
         <source>Forget what the profile &quot;%s&quot; holds and set every field to the built-in value?</source>
         <translation>Den Inhalt des Profils &quot;%s&quot; verwerfen und jedes Feld auf den eingebauten Wert setzen?</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="1554"/>
-        <location filename="../taskpanel.py" line="1558"/>
+        <location filename="../taskpanel.py" line="1483"/>
+        <location filename="../taskpanel.py" line="1487"/>
         <source>No counter fin</source>
         <translation>Keine Gegenfinne</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="2071"/>
+        <location filename="../taskpanel.py" line="2000"/>
         <source>no tine of the fin finds the face there</source>
         <translation>dort trifft keine Zinke der Finne die Fläche</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="2632"/>
+        <location filename="../taskpanel.py" line="2337"/>
         <source>Not possible</source>
         <translation>Nicht möglich</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="2679"/>
+        <location filename="../taskpanel.py" line="2384"/>
         <source>Notes</source>
         <translation>Hinweise</translation>
     </message>
     <message>
-        <location filename="../taskpanel.py" line="2672"/>
+        <location filename="../taskpanel.py" line="2377"/>
         <source>%d fin(s), %.2f mm high, %.2f mm thick</source>
         <translation>%d Finne(n), %.2f mm hoch, %.2f mm dick</translation>
     </message>
@@ -1756,7 +1756,7 @@
     </message>
     <message>
         <location filename="../preferences.py" line="48"/>
-        <location filename="../taskpanel.py" line="186"/>
+        <location filename="../taskpanel.py" line="169"/>
         <source>Overhangs</source>
         <translation>Überhänge</translation>
     </message>
@@ -1792,7 +1792,7 @@
     </message>
     <message>
         <location filename="../preferences.py" line="64"/>
-        <location filename="../taskpanel.py" line="187"/>
+        <location filename="../taskpanel.py" line="170"/>
         <source>Bridges</source>
         <translation>Brücken</translation>
     </message>
@@ -1895,6 +1895,11 @@
         <location filename="../presets.py" line="194"/>
         <source>there is a profile &quot;%s&quot; already</source>
         <translation>es gibt schon ein Profil &quot;%s&quot;</translation>
+    </message>
+    <message>
+        <location filename="../export_step.py" line="46"/>
+        <source>the STEP export requires the module Import, which is not available in your copy of FreeCAD</source>
+        <translation>der STEP-Export erfordert das Modul Import, das in dieser Version von FreeCAD nicht verfügbar ist</translation>
     </message>
 </context>
 <context>
