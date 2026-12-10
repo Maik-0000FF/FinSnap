@@ -25,7 +25,6 @@ the file and ignores it. No mesh and no print settings.
 """
 
 import FreeCAD as App
-import Import
 
 from .i18n import translate
 
@@ -34,6 +33,9 @@ SCRATCH_DOCUMENT = "FinSnapStepExport"
 
 
 def write(path, named_shapes):
+    # Loaded here, so that a FreeCAD built without it lacks only this export.
+    import Import
+
     if not named_shapes:
         raise ValueError(translate("FinSnap", "nothing to export"))
     for name, shape in named_shapes:
