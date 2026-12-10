@@ -11,6 +11,10 @@ All notable changes to FinSnap are listed here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- The Addon Manager no longer reports on installation that FinSnap requires Import, which is not available (#290)
+
 ## [0.19.1] - 2026-11-26
 
 ### Added
