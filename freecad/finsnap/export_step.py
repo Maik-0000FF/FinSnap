@@ -12,6 +12,7 @@ INPUTS this has to withstand (write()):
   list of (name, shape)                 ->  STEP with one named object each
   empty list                            ->  ValueError
   shape without solids (empty, a face)  ->  ValueError naming it
+  FreeCAD without the module Import     ->  ValueError saying so
   same name twice                       ->  written as given; the slicer shows both
   edges on offset curves (a pocket
     offset from an ellipse)             ->  read back whole: every shape is written
@@ -25,7 +26,6 @@ the file and ignores it. No mesh and no print settings.
 """
 
 import FreeCAD as App
-import Import
 
 from .i18n import translate
 
@@ -39,6 +39,12 @@ def write(path, named_shapes):
     for name, shape in named_shapes:
         if not shape.Solids:
             raise ValueError(translate("FinSnap", "%s has no solid to export") % name)
+    # Loaded here, so that a FreeCAD built without it lacks only this export.
+    try:
+        import Import
+    except ImportError as error:
+        raise ValueError(translate("FinSnap", "the STEP export requires the module Import, which is not "
+                                              "available in your copy of FreeCAD")) from error
 
     # The STEP writer takes document objects, whose labels become the names
     # in the file; a hidden document holds them, so the user's stays untouched.
