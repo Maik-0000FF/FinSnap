@@ -619,6 +619,28 @@ def step_with_offset_curves():
                "the STEP export brings the pocketed block back whole%s" % after)
 
 
+def step_without_import():
+    """A FreeCAD built without the module Import: the STEP export says so with
+    the error its command shows, and leaves no document or file behind."""
+    path = os.path.join(tempfile.mkdtemp(), "box.step")
+    documents = set(App.listDocuments())
+    loaded = sys.modules.get("Import")
+    sys.modules["Import"] = None  # makes the import fail as if the module were missing
+    try:
+        export_step.write(path, [("box", Part.makeBox(*BOX))])
+        refused = None
+    except ValueError as error:
+        refused = error
+    finally:
+        del sys.modules["Import"]
+        if loaded is not None:
+            sys.modules["Import"] = loaded
+    expect(refused is not None and isinstance(refused.__cause__, ImportError),
+           "without the module Import the STEP export is refused: %s" % refused)
+    expect(set(App.listDocuments()) == documents and not os.path.exists(path),
+           "the refused STEP export leaves no document and no file")
+
+
 def counter_bridges_bore(doc):
     """With the tine grid restarted after a gap, the counter fin under the
     end ring of a tube stands where it was planned, over the bore, with tines
@@ -1730,6 +1752,7 @@ def main():
     steps_on_the_undo_stack(doc)
     fins_follow_into_a_container(doc)
     step_with_offset_curves()
+    step_without_import()
     print("all checks passed", file=sys.__stdout__)
 
 

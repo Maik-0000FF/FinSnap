@@ -18,7 +18,7 @@ All notable changes to FinSnap are listed here. The format follows
 ### Fixed
 
 - The Addon Manager no longer reports on installation that FinSnap requires Import, which is not available (#290)
-- A FreeCAD built without the Import module lacks only the STEP export, instead of every command of FinSnap (#290)
+- A FreeCAD built without the Import module lacks only the STEP export, which says so, instead of every command of FinSnap (#290)
 
 ## [0.19.1] - 2026-11-26
 
